@@ -1,0 +1,15 @@
+body.front { 
+  background-color: darkblue; 
+  color: white; 
+  text-align: center;
+} 
+ body.page2 { 
+  background-color: purple; 
+  color: white; 
+} 
+ p {
+	color:yellow;
+	}
+.left {
+	text-align: left;
+	}
