@@ -1,15 +1,142 @@
+body {
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-image: url("images/Chelsea_huddle_vs_Arsenal.webp");
+    background-position-y: -200px;
+}
 body.front { 
-  background-color: darkblue; 
+  background-color: #001489;
   color: white; 
   text-align: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
 } 
  body.page2 { 
   background-color: purple; 
   color: white; 
+  color: yellow;
+  background-image: url("images/bkgnd.svg")
 } 
+body.page4 { 
+  background-color: darkblue; 
+  color: white; 
+  text-align: center;
+  justify-content: center;
+} 
+body.register {
+  background-image: url("images/bkgnd.svg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  p {
+    color: white;
+  }
+
+}
  p {
-	color:yellow;
+	color:white;
 	}
-.left {
-	text-align: left;
+.center {
+	text-align: center;
 	}
+header {
+  background-color: white;
+  display: block;
+  text-align: center;
+  display: flex;
+  flex-direction: display;
+  justify-content: center;
+
+  p:first-child {
+    width: 100px;
+
+  }
+  p:last-child {
+    width: 90%;
+    text-align: center;
+  }
+}
+.big {
+  font-size: 2rem;
+
+  a {
+    display: inline-block;
+    margin: 7px 25px 0;
+
+  }
+}
+.middle {
+  height: 100px;
+  background-color: white;  
+  line-height: 160px;
+  display: flex;
+  align-items: center;
+}
+  img {
+    display: inline;
+    vertical-align: middle;
+  }
+  body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.carousel-section {
+    background: white;
+    padding: 40px 0;
+}
+
+.carousel-section2 {
+  background: rgb(228, 231, 245);
+  padding: 40px 0;
+}
+.carousel-container {
+    display: flex !important;
+    align-items: center;
+    max-width: 900%;
+    justify-content: center;
+    gap: 15px;
+    margin: 0 auto;
+}
+
+/* LE PLUS IMPORTANT : empêcher l'empilement des images */
+.image-scroll {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 20px;
+     padding: 20px 0;
+    max-width: 80%;
+    background: white;
+    white-space: nowrap;
+    position: relative;
+    z-index: 1;
+}
+
+/* Pour empêcher les images de se mettre sur plusieurs lignes */
+.image-scroll img {
+    height: 250px;
+    flex-shrink: 0 !important;
+    display: inline-block;
+}
+
+.scroll-btn {
+    background: #0033cc;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    position: relative;
+    z-index: 10;   /* make sure buttons are clickable */
+}
+
+.scroll-btn:active, .scroll-btn:focus {
+  border:3px solid black;
+}
+

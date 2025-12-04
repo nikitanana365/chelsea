@@ -2,17 +2,104 @@
 <head> <link rel="stylesheet" href="style.css"> 
 	 <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
 	 <title> Chelsea FC</title>
+	 
+
 </head>
 <body class="front">
-<p class="left"><img class="left" src="images/chelseafc.jpg"  width="100" height="100" /></p>
+<header>
+	<p class="left middle"><a href="index.html"><img src="images/Main_Website_Badge_-_Colour.webp"  width="100" height="100" /></a></p>
+	<p class="big">
+		<a href="STORY.html">STORY</a>
+		<a href="SHOP.html">SHOP</a> 
+		<a href="REGISTER.html">REGISTER</a> </br>
+	</p>
+</header>
+<div style="margin:400px 20px 20px; display: flex; background-color: white; padding: 25px; justify-content: space-between;">
+	<video id="bg-video" autoplay muted loop playsinline style="max-width: 500px;">
+    	<source src="images/Training.mp4" type="video/mp4" width="300" height="300">
+    </video>	
+	<div style="max-width: 400px; padding: 25px; background-color: white; color: black;">
+		<h2>Chelsea training against Arsenal</h2>
+		<p style="color: black;"> 
+			Our first team prepare itself for the match against Arsenal. Let's see if we can beat the number one in premier league and champions league club!
+		</p></div>
+		
+</div>
+<img src="images/blueScreenshot 2025-12-02 141349.jpg" class="hover-fade" alt="">
+<div class="carousel-section">
+  <div class="carousel-container">
+    <button class="scroll-btn left">←</button>
+    <div class="image-scroll" id="gallery">
+      <img src="images/photo1Christmas_2025_Magic_of_Blue_Web_article_1.webp" alt="">
+      <img src="images/photo2Xmas_2025_MOB_Estevao_Pedro_4.webp" alt="">
+      <img src="images/photo3millie-bright-christmas-campaign.webp" alt="">
+      <img src="images/FerlandMendyDeChelsea.webp" alt="">
+	  <img src="images/garnacho-christmas-campaign-bench.webp" alt="">
+    </div>
+    <button class="scroll-btn right">→</button>
+  </div>
+</div>
+<script>
+		const gallery = document.getElementById('gallery');
 
-<h1>CHELSEA FC</h1>	
- <img src="images/supercuptrophy.png" width="150" height="170"  />
-<img src="images/trophypl.png" width="200" height="200"  />
-<img src="images/chelseafc.jpg"  width="200" height="200" />
-<img src="images/trophyucl.png" width="200" height="200" />
-<img src="images/europaleaguetrophy.png" width="170" height="170"  />
+		document.querySelector('.left').onclick = () => {
+			alert("high");
+			gallery.scrollBy({ left: -300, behavior: 'smooth' });
+		};
 
-<p> Welcome to the official website of Chelsea FC.</br>
-<p> Discover the story off the greatest club of London.</p>
- <a href="story.html"> The Story </a> </br>
+		document.querySelector('.right').onclick = () => {
+			
+			gallery.scrollBy({ left: 300, behavior: 'smooth' });
+		};
+</script>
+<img src="images/Reece_James_vs_Spurs.webp" width="1350">
+<div class="carousel-section">
+<div class="carousel-container">
+	<a href="https://www.nike.com/gb/"><img src="images/Nike_Swoosh_Black.webp"></a>
+	<a href="https://fptsoftware.com/fpt-chelseafc"><img src="images/fpt_footer_600x200.webp"></a>
+	<a href="https://bingx.com/en?ch=bm_cfc"><img src="images/bingx_footer_600x200.webp"></a>
+</div>
+</div>
+<p>&nbsp;</p>
+		<div class="carousel-section2">
+		<div class="carousel-container">
+
+			<a href="https://www.discoverasr.com/en/sign-"><img src="images/Ascott_Logo_wo_Crest_Blue.webp"></a>
+			<a href="https://www.cadbury.co.uk/"><img src="images/cadbury_footer_600x200.webp"></a>
+			<a href="https://www.carling.com/"><img src="images/carling_footer_600x200.webp"></a>
+			<a href="https://champions-travel.com/"><img src="images/champions_travel_footer_600x200.webp"></a>
+
+		</div>
+		</div>
+
+		<div class="carousel-section2">
+		<div class="carousel-container">
+	
+			<a href="https://www.chelseafc.com/en/damac"><img src="images/damac_footer_600x200.webp"></a>
+			<a href="https://www.ea.com/fr/games/ea-sports-fc/fc-26"><img src="images/easports_footer_600x200.webp"></a>
+			<a href="https://en.linglong.cn/"><img src="images/linglone_footer_600x200.webp"></a>
+			<a href="https://mws.com/"><img src="images/mws_footer_600x200.webp"></a>
+
+
+		</div>
+		</div>
+
+		<div class="carousel-section2">
+		<div class="carousel-container">
+
+			<a href="https://www.msccruises.co.uk/"><img src="images/msc_footer_600x200.webp"></a>
+			<a href="https://www.predatorenergydrink.com/en-za/"><img src="images/predator_footer_600x200.webp"></a>
+			<a href="https://www.suredeodorant.co.uk/home.html"><img src="images/sure_footer_600x200.webp"></a>
+			<a href="https://www.travelconnectionleisure.com/"><img src="images/travel_connection_footer_600x200.webp"></a>
+
+
+
+		
+		
+		
+		
+		</div>
+		</div>
+
+<p>&nbsp;</p>	
+</body></html>
